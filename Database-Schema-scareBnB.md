@@ -53,5 +53,6 @@
  | placeId | integer | not null, references `Places` |
  | review | text | not null |
 
-![scareBnB - dbdiagram](https://user-images.githubusercontent.com/87240318/156897478-62e2430d-ef60-4b98-b86e-da0096832810.png)
+![scareBnB - dbdiagram](https://user-images.githubusercontent.com/87240318/156897725-2b7941fe-09b5-4b33-a46e-d118dcd327c8.png)
+
 
