@@ -15,6 +15,7 @@
  | id | integer | not null, primary key, increment | 
  | userId | integer | not null, references `Users` |
  | address | string | not null, unique |
+ | zipcode | integer | not null |
  | city | string | not null |
  | state | string | not null |
  | country | string | not null |  
