@@ -52,4 +52,5 @@
  | spotId | integer | not null, references `Spots` |
  | review | text | not null |
 
-![scareBnB - dbdiagram](https://user-images.githubusercontent.com/87240318/156896551-428f545c-ce1c-4ea6-ad58-27d7f47c67df.png)
+![scareBnB - dbdiagram](https://user-images.githubusercontent.com/87240318/156897478-62e2430d-ef60-4b98-b86e-da0096832810.png)
+
