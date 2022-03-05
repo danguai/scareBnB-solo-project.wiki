@@ -41,7 +41,7 @@
  | startDate | dateTime | not null, references `Spots` |
  | endDate | dateTime | not null, references `Spots` |
 
-## `favorites`
+## `Favorites`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
