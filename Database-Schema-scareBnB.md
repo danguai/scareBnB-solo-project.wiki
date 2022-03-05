@@ -9,7 +9,7 @@
  | profileImageUrl | string |  | 
  | hashed_password | string | not null | 
 
-## `Spots`
+## `Places`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
