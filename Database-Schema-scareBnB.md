@@ -9,41 +9,41 @@
  | profileUrl | string |  | 
  | hashed_password | string | not null | 
 
-
-
-## `Questions`
+## `Spots`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | message | text | not null | 
  | userId | integer | not null, references `Users` |
- | title | string | not null |  
- | questionImg1 | string |  | 
- | questionImg2 | string |  |
- | questionImg3 | string |  |  
+ | address | string | not null, unique |
+ | city | string | not null |
+ | state | string | not null |
+ | country | string | not null |  
+ | price | decimal |  |  
 
-## `Answers`
+## `Images`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | message | text | not null | 
- | userId | integer | not null, references `Users` | 
- | questionId | integer | not null, references `Questions` | 
- | answerImg1 | string |  | 
- | answerImg2 | string |  |
- | answerImg3 | string |  | 
+ | spotId | integer | not null, references `Spots` | 
+ | url1 | string |  | 
+ | url2 | string |  |
+ | url3 | string |  | 
+ | url4 | string |  | 
+ | url5 | string |  |
+ | url6 | string |  | 
 
-## `Upvotes`
- | column name | data type | details | 
-| ----------- | ----------- | ----------- |
- | id | integer | not null, primary key, increment | 
- | userId | integer | not null, references `Users` | 
- | answerId | integer | not null, references `Answers` | 
-
-## `Downvotes`
+## `Bookings`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | userId | integer | not null, references `Users` | 
- | answerId | integer | not null, references `Answers` | 
+ | spotId | integer | not null, references `Spots` |
+ | startDate | dateTime | not null, references `Spots` |
+ | endDate | dateTime | not null, references `Spots` |
 
+## `favorites`
+ | column name | data type | details | 
+| ----------- | ----------- | ----------- |
+ | id | integer | not null, primary key, increment | 
+ | userId | integer | not null, references `Users` | 
+ | spotId | integer | not null, references `Spots` |
