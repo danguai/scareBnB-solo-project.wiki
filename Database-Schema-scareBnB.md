@@ -25,7 +25,7 @@
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | spotId | integer | not null, references `Spots` | 
+ | placeId | integer | not null, references `Places` | 
  | images | images |  | 
 
 ## `Bookings`
@@ -33,23 +33,23 @@
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | userId | integer | not null, references `Users` | 
- | spotId | integer | not null, references `Spots` |
- | startDate | dateTime | not null, references `Spots` |
- | endDate | dateTime | not null, references `Spots` |
+ | placeId | integer | not null, references `Places` |
+ | startDate | dateTime | not null |
+ | endDate | dateTime | not null |
 
 ## `Favorites`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | userId | integer | not null, references `Users` | 
- | spotId | integer | not null, references `Spots` |
+ | placeId | integer | not null, references `Places` |
 
 ## `Reviews`
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
  | userId | integer | not null, references `Users` | 
- | spotId | integer | not null, references `Spots` |
+ | placeId | integer | not null, references `Places` |
  | review | text | not null |
 
 ![scareBnB - dbdiagram](https://user-images.githubusercontent.com/87240318/156897478-62e2430d-ef60-4b98-b86e-da0096832810.png)
