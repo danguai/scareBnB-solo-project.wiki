@@ -16,10 +16,10 @@
  | userId | integer | not null, references `Users` |
  | address | string | not null, unique |
  | zipcode | integer | not null |
- | city | string | not null |
- | state | string | not null |
- | country | string | not null |  
- | price | decimal |  |  
+ | city | string | not null, min: 3, max: 85 |
+ | state | string | not null, min: 3, max: 60 |
+ | country | string | not null, min: 3, max: 60 |  
+ | price | decimal | not null |  
  | rating | small integer |  |  
 
 ## `Images`
