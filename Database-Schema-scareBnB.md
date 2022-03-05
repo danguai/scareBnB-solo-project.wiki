@@ -51,3 +51,5 @@
  | userId | integer | not null, references `Users` | 
  | spotId | integer | not null, references `Spots` |
  | review | text | not null |
+
+![scareBnB - dbdiagram](https://user-images.githubusercontent.com/87240318/156896551-428f545c-ce1c-4ea6-ad58-27d7f47c67df.png)
